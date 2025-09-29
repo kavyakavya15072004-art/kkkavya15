@@ -1,0 +1,22 @@
+<!DOCTYPE HTML> 
+<html> <Head>
+<title>Factorial Calculator </title>
+</head>
+<body >
+<h2> Factorial Calculator</h2> 
+<Input type="number"id="numberinput"placeholder="Enter a number">
+<Button onclick=calculateFactorial()">calculate</button><p> id="result"></p>
+ <Script>
+ // Java function to calculate factorial function factorial(n){ 
+If(n==0||n===1) return 1;
+ return n*factorial(n-1); }
+ //Function to read input and show result Function calculateFactorial(){
+ Const input=document.getElementByld("numberInput").value;
+ Const num=parseInt(input);
+ If(isNaN(num)||num<0){
+ document.getElementByld("result").innerText="please enter a non-negative number."; return; }
+ Const result=factorial(num);
+ document.getElementById(result").innerText=`Factorial of ${num} is ${result};` }
+ </script> 
+</body>
+ </html>
